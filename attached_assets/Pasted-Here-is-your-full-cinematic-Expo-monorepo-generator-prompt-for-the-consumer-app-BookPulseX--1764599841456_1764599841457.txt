@@ -1,0 +1,276 @@
+Here is your **full cinematic Expo monorepo generator prompt** for the consumer app **BookPulseX**, keeping perfect consistency with DriveDeckX, MoodLensX, CalendarGlowX, VisionBoardPlacesX, etc.
+
+It is ready to copy-paste directly into Replit.
+
+---
+
+# 🎬 **CINEMATIC EXPO MONOREPO GENERATOR PROMPT — BookPulseX**
+
+You are a **Replit Monorepo Generator**.
+Create a **premium, cinematic, 60fps Expo monorepo** named **BookPulseX**.
+
+---
+
+# 📁 **1. pnpm Monorepo Workspaces**
+
+Generate the following directory structure:
+
+```
+/apps/mobile
+/packages/ui
+/packages/books
+pnpm-workspace.yaml
+turbo.json
+```
+
+Use:
+
+* **pnpm**
+* **Expo SDK 51+**
+* **Expo Router**
+* **TypeScript**
+* **NativeWind**
+* **React Native Reanimated 3**
+* **expo-av**
+
+---
+
+# 🌈 **2. CINEMATIC VISUAL DESIGN SYSTEM**
+
+### **Palette (Neon Pulse Style)**
+
+* Neon Cyan: **#00FFE6**
+* Neon Magenta: **#FF00FB**
+* Base background: **#030013** (deep cosmic black-purple)
+
+### **Typography**
+
+* **Inter ExtraBold**
+
+  * Giant uppercase trending titles
+  * Oversized numeric metrics
+
+### **Premium Motion (60fps with Reanimated 3)**
+
+All motion must feel alive and musical:
+
+✔ **Pulse Waves Animation**
+– Cyan & magenta neon waves pulsing behind trending books
+– Smooth amplitude oscillation
+– Subtle bloom & glow
+
+✔ **Cinematic Book Carousel (60fps)**
+– Horizontal streaming movement
+– Momentum + friction physics
+– 3D tilt on press
+
+✔ **Neon Stroke Glow**
+– Each trending book card floats slightly
+– Neon outline pulses with popularity score
+– Soft lens blur edges
+
+✔ **Reel Preview (expo-av)**
+– Press-and-hold → book summary reel auto-plays
+– Dimmed backdrop
+– Title + category glow into focus
+– Minimalist cinematic music option
+
+---
+
+# 📚 **3. CORE FEATURES**
+
+### **A. Google Books API Integration**
+
+Implement:
+
+```
+searchTrendingBooks(category)
+searchPopularBooks()
+fetchBookDetails(volumeId)
+```
+
+Using the free endpoints:
+
+`https://www.googleapis.com/books/v1/volumes`
+
+### Data to extract:
+
+* Title
+* Authors
+* Categories
+* Description
+* Ratings
+* Preview images
+* Publisher
+* Popularity proxy (using:
+
+  * ratingsCount
+  * search frequency
+  * recency signals)
+
+Then convert into:
+
+**Popularity Score** = normalized 0–100 metric.
+
+---
+
+### **B. Popularity Pulse Waves**
+
+Render each trending book with:
+
+* neon pulse waves behind card
+* animation intensity = popularity score
+* card glow becomes stronger for more popular titles
+
+---
+
+### **C. Reel Mode**
+
+Press-and-hold on any book → open a **Cinematic Book Reel**:
+
+* expo-av plays:
+
+  * rotating cover preview
+  * category flashes
+  * 1–2 sentence AI-generated summary
+* book rotates slowly in center
+* neon spotlight moves behind it
+
+---
+
+### **D. Book Expansion Screen**
+
+Tap to expand:
+
+* Fullscreen neon panel
+* Title in massive bold uppercase
+* Animated underline
+* Book details slide-in
+* Mood-based color glow
+
+---
+
+# 📦 **4. PACKAGES TO GENERATE**
+
+## `/packages/ui` — Cinematic Components
+
+Include:
+
+* `PulseWaveBackground` (animated waves)
+* `TrendingBookCard` (neon-edge card with parallax)
+* `NeonTitleBanner`
+* `BookReelViewer` (expo-av)
+* `CarouselStream` (60fps scrolling)
+* `GlowPanel`
+* `PulseMetricBadge`
+* `BlurBackdrop`
+* `ParallaxScroll`
+
+All using:
+
+* NativeWind
+* Reanimated 3
+* 60fps animations
+* Dynamic neon effects
+
+---
+
+## `/packages/books` — Google Books API Client
+
+Provide:
+
+### **API Wrapper**
+
+```
+searchTrendingBooks(category)
+searchPopularBooks()
+getBookDetails(volumeId)
+computePopularityScore(volume)
+extractReelAssets(volume)
+```
+
+### **Helpers**
+
+* Category cleaner
+* Popularity scoring function
+* Cover thumbnail extractor
+* Reel asset generator
+
+Return objects in unified format:
+
+```
+{
+  id,
+  title,
+  authors,
+  category,
+  rating,
+  popularity,
+  cover,
+  reelAssets,
+  neonColor
+}
+```
+
+---
+
+# 📱 **5. REQUIRED SCREENS**
+
+## **Home / Trending Screen**
+
+* Massive glowing heading: **BOOKPULSEX**
+* Neon pulse-wave animation background
+* Streaming 60fps trending carousel
+* Tap = expand
+* Press-and-hold = reel preview
+
+---
+
+## **Category Screen**
+
+* Category title banner with neon underline
+* Grid of book cards
+* Magnetic scrolling
+* Filter pill chips glowing on tap
+
+---
+
+## **Book Expansion Screen**
+
+* Fullscreen neon panel
+* Giant title
+* Soft parallax background using cover art
+* Stats row:
+
+  * popularity pulse
+  * rating
+  * category
+* “Watch Reel” button → expo-av reel viewer
+
+---
+
+# 🧪 **6. OUTPUT REQUIREMENTS**
+
+Your generated monorepo must include:
+
+✔ Folder tree
+✔ All workspace configs
+✔ Books API client
+✔ Cinematic UI kit
+✔ Example Trending screen
+✔ Example Book Expansion screen
+✔ Example Reel Viewer
+✔ Environment variable stubs
+✔ Ready-to-run Expo project for Replit
+
+Everything must work inside **Expo Go** with no extra setup.
+
+---
+
+# 🚀 END OF PROMPT — Generate BookPulseX Now
+
+---
+
+When you’re ready for **App #5**, reply:
+
+**5**
