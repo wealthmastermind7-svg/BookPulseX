@@ -135,7 +135,7 @@ export function CarouselStream({
 
 const styles = StyleSheet.create({
   listContent: {
-    paddingLeft: (width - CARD_WIDTH) / 2,
+    paddingLeft: Spacing.xl,
     paddingRight: (width - CARD_WIDTH) / 2,
     paddingVertical: Spacing.lg,
   },
