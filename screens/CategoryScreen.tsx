@@ -45,7 +45,7 @@ export default function CategoryScreen({
     setLoading(true);
     setError(null);
     try {
-      const fetchedBooks = await fetchTrendingBooks(category, 20);
+      const fetchedBooks = await fetchTrendingBooks(category, 40);
       setBooks(fetchedBooks);
     } catch (err) {
       setError("Failed to load books. Please try again.");

@@ -121,7 +121,7 @@ function transformToBook(volume: GoogleBookVolume, index: number): Book {
 
 export async function fetchTrendingBooks(
   category: string,
-  maxResults: number = 12
+  maxResults: number = 40
 ): Promise<Book[]> {
   try {
     const query = encodeURIComponent(`subject:${category}`);
@@ -154,7 +154,7 @@ export async function fetchTrendingBooks(
   }
 }
 
-export async function fetchPopularBooks(maxResults: number = 12): Promise<Book[]> {
+export async function fetchPopularBooks(maxResults: number = 40): Promise<Book[]> {
   try {
     const url = `${BASE_URL}?q=bestseller&orderBy=relevance&maxResults=${maxResults}&langRestrict=en`;
 
