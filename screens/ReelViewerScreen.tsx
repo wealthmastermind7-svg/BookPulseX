@@ -137,22 +137,32 @@ export default function ReelViewerScreen({
         </Pressable>
 
         <View style={styles.reelContent}>
-          <Animated.View style={styles.coverContainer}>
-            <View style={styles.coverShadow}>
-              <Image
-                source={{ uri: book.cover }}
-                style={styles.coverImage}
-                contentFit="cover"
+          {book.cover ? (
+            <Animated.View style={styles.coverContainer}>
+              <View style={styles.coverShadow}>
+                <Image
+                  source={{ uri: book.cover }}
+                  style={styles.coverImage}
+                  contentFit="cover"
+                  cachePolicy="memory-disk"
+                />
+              </View>
+              <Animated.View
+                style={[
+                  styles.coverGlow,
+                  { shadowColor: book.neonColor },
+                  spotlightStyle,
+                ]}
               />
-            </View>
-            <Animated.View
+            </Animated.View>
+          ) : (
+            <View
               style={[
-                styles.coverGlow,
-                { shadowColor: book.neonColor },
-                spotlightStyle,
+                styles.coverPlaceholder,
+                { backgroundColor: book.neonColor, opacity: 0.3 },
               ]}
             />
-          </Animated.View>
+          )}
 
           <Animated.View
             entering={FadeInUp.delay(300).duration(500)}
@@ -281,6 +291,12 @@ const styles = StyleSheet.create({
     shadowOffset: { width: 0, height: 0 },
     shadowOpacity: 0.6,
     shadowRadius: 40,
+  },
+  coverPlaceholder: {
+    width: COVER_SIZE,
+    height: COVER_SIZE * 1.5,
+    borderRadius: BorderRadius.lg,
+    marginBottom: Spacing["3xl"],
   },
   infoContainer: {
     alignItems: "center",
